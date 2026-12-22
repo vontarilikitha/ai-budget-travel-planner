@@ -1,0 +1,6 @@
+langgraph==1.0.5
+openai==2.14.0
+python-dotenv==1.2.1
+fastapi==0.141.1
+uvicorn==0.52.1
+httpx==0.29.0

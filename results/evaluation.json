@@ -1,0 +1,370 @@
+{
+  "scope": "36 synthetic fixed-catalog scenarios; no live-price or itinerary-quality benchmark",
+  "scenarios": 36,
+  "invariants_passed": 36,
+  "within_budget": 17,
+  "infeasible": 19,
+  "revised": 22,
+  "rows": [
+    {
+      "destination": "chicago",
+      "budget_usd": 100,
+      "travelers": 1,
+      "initial_cents": 50600,
+      "final_cents": 36410,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "chicago",
+      "budget_usd": 100,
+      "travelers": 3,
+      "initial_cents": 130900,
+      "final_cents": 88330,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "chicago",
+      "budget_usd": 100,
+      "travelers": 6,
+      "initial_cents": 240900,
+      "final_cents": 155760,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "chicago",
+      "budget_usd": 620,
+      "travelers": 1,
+      "initial_cents": 50600,
+      "final_cents": 50600,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    },
+    {
+      "destination": "chicago",
+      "budget_usd": 620,
+      "travelers": 3,
+      "initial_cents": 130900,
+      "final_cents": 88330,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "chicago",
+      "budget_usd": 620,
+      "travelers": 6,
+      "initial_cents": 240900,
+      "final_cents": 155760,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "chicago",
+      "budget_usd": 1000,
+      "travelers": 1,
+      "initial_cents": 50600,
+      "final_cents": 50600,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    },
+    {
+      "destination": "chicago",
+      "budget_usd": 1000,
+      "travelers": 3,
+      "initial_cents": 130900,
+      "final_cents": 99550,
+      "within_budget": true,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "chicago",
+      "budget_usd": 1000,
+      "travelers": 6,
+      "initial_cents": 240900,
+      "final_cents": 155760,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "chicago",
+      "budget_usd": 5000,
+      "travelers": 1,
+      "initial_cents": 50600,
+      "final_cents": 50600,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    },
+    {
+      "destination": "chicago",
+      "budget_usd": 5000,
+      "travelers": 3,
+      "initial_cents": 130900,
+      "final_cents": 130900,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    },
+    {
+      "destination": "chicago",
+      "budget_usd": 5000,
+      "travelers": 6,
+      "initial_cents": 240900,
+      "final_cents": 240900,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    },
+    {
+      "destination": "boston",
+      "budget_usd": 100,
+      "travelers": 1,
+      "initial_cents": 50270,
+      "final_cents": 41360,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "boston",
+      "budget_usd": 100,
+      "travelers": 3,
+      "initial_cents": 126610,
+      "final_cents": 99880,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "boston",
+      "budget_usd": 100,
+      "travelers": 6,
+      "initial_cents": 229020,
+      "final_cents": 175560,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "boston",
+      "budget_usd": 620,
+      "travelers": 1,
+      "initial_cents": 50270,
+      "final_cents": 50270,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    },
+    {
+      "destination": "boston",
+      "budget_usd": 620,
+      "travelers": 3,
+      "initial_cents": 126610,
+      "final_cents": 99880,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "boston",
+      "budget_usd": 620,
+      "travelers": 6,
+      "initial_cents": 229020,
+      "final_cents": 175560,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "boston",
+      "budget_usd": 1000,
+      "travelers": 1,
+      "initial_cents": 50270,
+      "final_cents": 50270,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    },
+    {
+      "destination": "boston",
+      "budget_usd": 1000,
+      "travelers": 3,
+      "initial_cents": 126610,
+      "final_cents": 99880,
+      "within_budget": true,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "boston",
+      "budget_usd": 1000,
+      "travelers": 6,
+      "initial_cents": 229020,
+      "final_cents": 175560,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "boston",
+      "budget_usd": 5000,
+      "travelers": 1,
+      "initial_cents": 50270,
+      "final_cents": 50270,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    },
+    {
+      "destination": "boston",
+      "budget_usd": 5000,
+      "travelers": 3,
+      "initial_cents": 126610,
+      "final_cents": 126610,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    },
+    {
+      "destination": "boston",
+      "budget_usd": 5000,
+      "travelers": 6,
+      "initial_cents": 229020,
+      "final_cents": 229020,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    },
+    {
+      "destination": "new-york",
+      "budget_usd": 100,
+      "travelers": 1,
+      "initial_cents": 71280,
+      "final_cents": 52800,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "new-york",
+      "budget_usd": 100,
+      "travelers": 3,
+      "initial_cents": 180840,
+      "final_cents": 125400,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "new-york",
+      "budget_usd": 100,
+      "travelers": 6,
+      "initial_cents": 328680,
+      "final_cents": 217800,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "new-york",
+      "budget_usd": 620,
+      "travelers": 1,
+      "initial_cents": 71280,
+      "final_cents": 59730,
+      "within_budget": true,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "new-york",
+      "budget_usd": 620,
+      "travelers": 3,
+      "initial_cents": 180840,
+      "final_cents": 125400,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "new-york",
+      "budget_usd": 620,
+      "travelers": 6,
+      "initial_cents": 328680,
+      "final_cents": 217800,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "new-york",
+      "budget_usd": 1000,
+      "travelers": 1,
+      "initial_cents": 71280,
+      "final_cents": 71280,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    },
+    {
+      "destination": "new-york",
+      "budget_usd": 1000,
+      "travelers": 3,
+      "initial_cents": 180840,
+      "final_cents": 125400,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "new-york",
+      "budget_usd": 1000,
+      "travelers": 6,
+      "initial_cents": 328680,
+      "final_cents": 217800,
+      "within_budget": false,
+      "revised": true,
+      "invariants_passed": true
+    },
+    {
+      "destination": "new-york",
+      "budget_usd": 5000,
+      "travelers": 1,
+      "initial_cents": 71280,
+      "final_cents": 71280,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    },
+    {
+      "destination": "new-york",
+      "budget_usd": 5000,
+      "travelers": 3,
+      "initial_cents": 180840,
+      "final_cents": 180840,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    },
+    {
+      "destination": "new-york",
+      "budget_usd": 5000,
+      "travelers": 6,
+      "initial_cents": 328680,
+      "final_cents": 328680,
+      "within_budget": true,
+      "revised": false,
+      "invariants_passed": true
+    }
+  ]
+}
